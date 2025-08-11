@@ -1,0 +1,53 @@
+/* ===== Basic Page Settings ===== */
+.page-background {
+    background-color: #f5f5f5; /* light gray background for comfort */
+    font-family: Arial, sans-serif; /* clean, easy-to-read font */
+    margin: 20px; /* space around page content */
+}
+
+/* ===== Main Heading ===== */
+.main-heading {
+    color: #333333; /* dark gray text */
+    text-align: center; /* center the heading */
+    font-size: 2em; /* make it large */
+}
+
+/* ===== Paragraph Text ===== */
+.main-paragraph {
+    color: #555555; /* medium gray text */
+    line-height: 1.6; /* more spacing between lines */
+    font-size: 1em; /* normal text size */
+}
+
+/* ===== Links ===== */
+.external-link {
+    color: #0066cc; /* blue link */
+    text-decoration: none; /* remove underline */
+}
+
+.external-link:hover {
+    text-decoration: underline; /* underline when hovered */
+}
+
+/* ===== Ordered List ===== */
+.list {
+    background-color: #ffffff; /* white background */
+    padding: 15px; /* space inside the box */
+    border-radius: 5px; /* rounded corners */
+    list-style-type: decimal; /* numbered list */
+}
+
+/* ===== List Items ===== */
+.item {
+    padding: 5px 0; /* space between items */
+    font-weight: bold; /* make them stand out */
+}
+
+/* ===== Image Styling ===== */
+.featured-image {
+    display: block; /* ensures image is on its own line */
+    margin: 20px auto; /* center the image */
+    max-width: 100%; /* responsive image */
+    border: 3px solid #cccccc; /* light border */
+    border-radius: 10px; /* rounded edges */
+}
